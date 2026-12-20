@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#102b3a"><title>خونه‌یار</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="brand"><div class="mark">⌂</div><div><b>خونه‌یار</b><small>همراه هوشمند خانه</small></div></div><div class="offline">● آفلاین</div></header>
+<main>
+<section class="hero"><div class="hero-copy"><span class="eyebrow">خانه‌ات، همیشه تحت مراقبت</span><h1>مشکل خونه رو<br><em>با هم حل می‌کنیم.</em></h1><p>راهنمای ساده، مرحله‌به‌مرحله و ایمن برای نگهداری وسایل خانه.</p><button class="primary" onclick="showPage('diagnose')">شروع عیب‌یابی <span>←</span></button></div><div class="hero-art">⌂<i>✦</i><b>✓</b></div></section>
+<section class="section-head"><div><span class="eyebrow">دسترسی سریع</span><h2>از کجا شروع کنیم؟</h2></div></section>
+<div class="tiles">
+<button class="tile blue" onclick="showPage('diagnose')"><span class="tile-icon">⌕</span><b>عیب‌یابی وسایل</b><small>پیدا کردن علت مشکل</small></button>
+<button class="tile peach" onclick="showPage('guides')"><span class="tile-icon">▤</span><b>راهنمای کاربردی</b><small>نکته‌های ساده و مفید</small></button>
+<button class="tile mint" onclick="showPage('checklist')"><span class="tile-icon">✓</span><b>چک‌لیست خانه</b><small>کارهای نگهداری</small></button>
+<button class="tile lilac" onclick="showPage('reminders')"><span class="tile-icon">◷</span><b>یادآور سرویس</b><small>مراقبت به‌موقع</small></button>
+</div>
+<section class="tip"><div class="tip-icon">✦</div><div><b>نکته خونه‌یار</b><p>قبل از تمیزکاری یا بررسی هر وسیله برقی، آن را خاموش و از برق جدا کن.</p></div></section>
+<div id="page" class="page hidden"></div>
+</main>
+<nav class="bottom"><button class="active" onclick="home()">⌂<small>خانه</small></button><button onclick="showPage('diagnose')">⌕<small>عیب‌یابی</small></button><button onclick="showPage('checklist')">✓<small>چک‌لیست</small></button><button onclick="showPage('reminders')">◷<small>یادآورها</small></button></nav>
+<script src="app.js"></script>
+</body></html>
